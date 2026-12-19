@@ -32,6 +32,14 @@
     "t1000": "halloween_fever_1000.json"
   },
   {
+    "tag": "twinkle_night",
+    "category": "normal",
+    "eventId": "marathon_event-normal-010",
+    "t10000": "twinkle_night_10000.json",
+    "t5000": "twinkle_night_5000.json",
+    "t1000": "twinkle_night_1000.json"
+  },
+  {
     "tag": "akiroze",
     "category": "spotlight",
     "eventId": "marathon_event-relay-002",
@@ -147,5 +155,14 @@
     "t10000": "reine_10000.json",
     "t5000": "reine_5000.json",
     "t1000": "reine_1000.json"
+  },
+  {
+    "tag": "subaru",
+    "category": "spotlight",
+    "eventId": "marathon_event-relay-005",
+    "chapterId": "marathon_event-relay-005-chapter-01",
+    "t10000": "subaru_10000.json",
+    "t5000": "subaru_5000.json",
+    "t1000": "subaru_1000.json"
   }
 ]

@@ -164,5 +164,32 @@
     "t10000": "subaru_10000.json",
     "t5000": "subaru_5000.json",
     "t1000": "subaru_1000.json"
+  },
+  {
+    "tag": "hakos",
+    "category": "spotlight",
+    "eventId": "marathon_event-relay-005",
+    "chapterId": "marathon_event-relay-005-chapter-02",
+    "t10000": "hakos_10000.json",
+    "t5000": "hakos_5000.json",
+    "t1000": "hakos_1000.json"
+  },
+  {
+    "tag": "poruka",
+    "category": "spotlight",
+    "eventId": "marathon_event-relay-005",
+    "chapterId": "marathon_event-relay-005-chapter-03",
+    "t10000": "poruka_10000.json",
+    "t5000": "poruka_5000.json",
+    "t1000": "poruka_1000.json"
+  },
+  {
+    "tag": "ririka",
+    "category": "spotlight",
+    "eventId": "marathon_event-relay-005",
+    "chapterId": "marathon_event-relay-005-chapter-04",
+    "t10000": "ririka_10000.json",
+    "t5000": "ririka_5000.json",
+    "t1000": "ririka_1000.json"
   }
 ]
